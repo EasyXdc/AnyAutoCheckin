@@ -1,0 +1,27 @@
+# ============================================================
+# AnyRouter 自动签到配置文件
+# 复制本文件为 config.json 并填入你的信息
+# ============================================================
+
+{
+    // 浏览器 session cookie
+    // 获取方式：登录 https://anyrouter.top/console 后，按 F12 → Console → 输入 document.cookie → 复制 session=xxx 的值
+    "session_cookie": "",
+
+    // 用户 ID（首次运行可留空，脚本会自动从接口获取）
+    "user_id": "",
+
+    // 站点地址（一般不需要改）
+    "site_url": "https://anyrouter.top",
+
+    // Server酱通知配置
+    "notification": {
+        // 是否启用通知
+        "enabled": true,
+
+        // Server酱 SendKey
+        // 注册地址：https://sct.ftqq.com
+        // 留空则不推送通知
+        "serverchan_key": ""
+    }
+}
